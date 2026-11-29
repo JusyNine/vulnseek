@@ -1,4 +1,4 @@
-# VulnSeek
+# VulnSeek (烛微)
 
 一个使用 Python 标准库的单 Agent 项目。CLI 负责装配依赖，运行时负责推进对话和分发工具调用。
 
