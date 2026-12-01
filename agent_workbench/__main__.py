@@ -8,7 +8,7 @@ from .runtime import AgentError, Message
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run a tool-using agent.")
+    parser = argparse.ArgumentParser(description="VulnSeek (烛微) · Run a tool-using agent.")
     parser.add_argument("prompt")
     parser.add_argument("--demo", action="store_true", help="Count words offline.")
     parser.add_argument("--trace", action="store_true", help="Write run events to stderr.")
